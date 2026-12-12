@@ -1,0 +1,12 @@
+{
+    "name": "foodnati-upi-payment",
+    "version": "1.0.0",
+    "description": "Foodnati Direct UPI Payment",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.21.2"
+    }
+}
